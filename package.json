@@ -1,0 +1,16 @@
+{
+  "name": "branding-proposal-deck",
+  "private": true,
+  "version": "1.0.0",
+  "description": "브랜딩 제안서 PPT를 마크다운 소스로 관리하고 Marp CLI로 빌드하는 파이프라인",
+  "scripts": {
+    "build:pptx": "marp slides/proposal.md --theme themes/branding.css --pptx -o dist/proposal.pptx --allow-local-files",
+    "build:pdf": "marp slides/proposal.md --theme themes/branding.css --pdf -o dist/proposal.pdf --allow-local-files",
+    "build:html": "marp slides/proposal.md --theme themes/branding.css --html -o dist/proposal.html --allow-local-files",
+    "build": "npm run build:pptx && npm run build:pdf && npm run build:html",
+    "watch": "marp -w slides/proposal.md --theme themes/branding.css --html -o dist/proposal.html --allow-local-files"
+  },
+  "devDependencies": {
+    "@marp-team/marp-cli": "^3.4.0"
+  }
+}

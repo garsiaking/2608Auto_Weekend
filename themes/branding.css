@@ -1,0 +1,94 @@
+/* @theme branding */
+
+/*
+ * 브랜딩 제안서용 Marp 커스텀 테마
+ * 클라이언트별 브랜드 컬러/폰트를 바꿀 때는 아래 :root 변수만 수정하면 됩니다.
+ */
+
+@import 'default';
+
+:root {
+  --brand-primary: #1a1a2e;
+  --brand-accent: #e94560;
+  --brand-sub: #0f3460;
+  --brand-bg: #ffffff;
+  --brand-text: #1a1a2e;
+  --brand-muted: #6b7280;
+  --brand-font: 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+}
+
+section {
+  font-family: var(--brand-font);
+  background: var(--brand-bg);
+  color: var(--brand-text);
+  padding: 60px 70px;
+}
+
+h1 {
+  color: var(--brand-primary);
+  font-size: 2.2em;
+  font-weight: 800;
+}
+
+h2 {
+  color: var(--brand-primary);
+  font-size: 1.5em;
+  font-weight: 700;
+}
+
+h3 {
+  color: var(--brand-sub);
+}
+
+a {
+  color: var(--brand-accent);
+}
+
+strong {
+  color: var(--brand-accent);
+}
+
+/* 표지 슬라이드: <!-- _class: cover --> */
+section.cover {
+  background: linear-gradient(135deg, var(--brand-primary) 0%, var(--brand-sub) 100%);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+section.cover h1 {
+  color: #ffffff;
+  font-size: 2.8em;
+}
+section.cover p {
+  color: #d0d5e0;
+}
+
+/* 섹션 구분 슬라이드: <!-- _class: section --> */
+section.section {
+  background: var(--brand-primary);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+}
+section.section h2 {
+  color: #ffffff;
+  font-size: 2em;
+}
+
+/* 강조/인용: <!-- _class: quote --> */
+section.quote {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+section.quote h2 {
+  font-size: 1.8em;
+  color: var(--brand-accent);
+}
+
+footer {
+  color: var(--brand-muted);
+  font-size: 0.5em;
+}
